@@ -8,6 +8,6 @@
 
 ## Disgo Libraries
 
-| Library       | Website                  | Description                         | License                                    |
-| :------------ | :----------------------- | :---------------------------------- | :----------------------------------------- |
-| Be the first! | URL to the library code. | A quick description of the library. | The name of the license your library uses. |
+| Library       | Description                         | License                                    |
+| :------------ | :---------------------------------- | :----------------------------------------- |
+| [disgoform](https://github.com/switchupcb/disgoform)| Manage the application commands of your Discord Bot with code. | Apache License 2.0 |
